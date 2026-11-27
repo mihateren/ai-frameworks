@@ -1,0 +1,23 @@
+# Виртуальное окружение
+.venv/
+
+# Служебные файлы Python
+__pycache__/
+*.py[cod]
+
+# Временные файлы Jupyter
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Служебные данные автоматического запуска
+.runtime/
+
+# Локальные резервные копии
+backup_*/
+
+# Системные файлы macOS
+.DS_Store
+
+# Неиспользуемые исходные сигналы HAR
+data/UCI HAR Dataset/train/Inertial Signals/
+data/UCI HAR Dataset/test/Inertial Signals/

@@ -1,0 +1,50 @@
+{
+  "run_id": "20261118T194054Z",
+  "python": "3.14.3 (main, Feb  3 2026, 15:32:20) [Clang 17.0.0 (clang-1700.6.3.2)]",
+  "seed": 42,
+  "cv_folds": 5,
+  "random_search_iterations": 8,
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "nbformat": "5.11.1",
+    "ipython": "9.18.1"
+  },
+  "source_sha256": {
+    "src/__init__.py": "b826d85cb718679a1c6b66a26fd3e7f7b30c6dd2a8c0631ce0662a3efcdc4300",
+    "src/config.py": "53c94fbf27b7c2811fec2eaeadcdba0a5443fb0039f8127b336f38bad47b28a8",
+    "src/data.py": "a7905790d7ed62b9cca1f0c4510e1e68f064ad09cf47e71f0c8b422457d98bbd",
+    "src/evaluation.py": "d7a5ebff0d3d3bb9bf5f9b913ced7af9b8b5091291de09a9761f416f5690711a",
+    "src/my_boosting.py": "508f0369d5a19ebf6656e499658fc6cf2e33a7a27863073c36c8d2ff7acc7ee4",
+    "src/my_forest.py": "4558ed274025d88b108ea971904957e2f1d6fc4744adf690d2ab8e287e3c27fa",
+    "src/my_knn.py": "764da49350031a170ee40f555ae9d5d826f57a478134f682100ebd9187c9a773",
+    "src/my_linear.py": "3f2a2f128e86d3d3eae9a078086db643a38307dc86fd9505b0dc5c1c8f297ffd",
+    "src/my_tree.py": "942034e50e335a268de616fc9443aa3d607fb184f9d1b580e1c18c50f6ac9da8",
+    "src/plots.py": "c8748711dc45afa82d43b28dc363006458266f3a2fcdc56a53e4b28a6cdd03b3",
+    "src/preprocessing.py": "dc04f3daff17876d0c698984de261f20826c652718b9c3c7b79263ad999467e5"
+  },
+  "data_sha256": {
+    "data/kc_house_data.csv": "d0875baa0251b21d4bdc9d2ae940a4fe0bb6009824f23dd0e2a5b2bf04557b7e",
+    "data/UCI HAR Dataset/features.txt": "b384889885b1c8680ecf250e0e605b4c79536cdf09ce9f2fa7225a3c6773b5c7",
+    "data/UCI HAR Dataset/activity_labels.txt": "f6e6b292704438261f0283b2a82659ab0661447dc16520938bdf379ed1bf8de0",
+    "data/UCI HAR Dataset/train/X_train.txt": "9c1246099c8d5463779eec5a3845cc3898df9d8c715441ab2a1232d4421fc42f",
+    "data/UCI HAR Dataset/train/y_train.txt": "415b3357e2e2d5e70a45c781947c6bdd80e0410a579d862eedcd6bbce3c694ef",
+    "data/UCI HAR Dataset/train/subject_train.txt": "66e1e2fbe9b396fa5155f531dc3348c803f503be663e2318772d49947db9153a",
+    "data/UCI HAR Dataset/test/X_test.txt": "99035209add50d17650e847d8a4658d784a5707466ebb7c2deb97c28e5250a78",
+    "data/UCI HAR Dataset/test/y_test.txt": "2a94cb53ca46b956c1b2aebd4a09a72badd8a8e9ea9cdfe9f31b3306a08666bb",
+    "data/UCI HAR Dataset/test/subject_test.txt": "63b8c577f4a85431c06bd87f6384608c90a9f72f05c7956dd21255dc63515c07"
+  },
+  "completed": [
+    "lab1_knn.ipynb",
+    "lab2_linear_logistic.ipynb",
+    "lab3_decision_tree.ipynb",
+    "lab4_random_forest.ipynb",
+    "lab5_gradient_boosting.ipynb",
+    "final_comparison.ipynb"
+  ],
+  "status": "completed",
+  "finished_at": "2026-11-18T20:26:02.404229+00:00"
+}
